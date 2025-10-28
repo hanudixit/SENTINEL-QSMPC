@@ -1,0 +1,5 @@
+{
+  "name": "Q-SMPC Platform Dashboard",
+  "description": "A UI dashboard for a Quantum-Inspired Secure Multi-Party Computation (Q-SMPC) platform, designed for defense and cybersecurity use-cases. It visualizes MPC jobs, entropy metrics, compliance, and audit trails.",
+  "requestFramePermissions": []
+}
